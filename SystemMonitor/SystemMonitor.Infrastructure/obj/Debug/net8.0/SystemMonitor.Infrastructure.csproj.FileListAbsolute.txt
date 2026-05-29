@@ -1,0 +1,16 @@
+E:\SystemMonitor\SystemMonitor\SystemMonitor.Infrastructure\bin\Debug\net8.0\SystemMonitor.Infrastructure.deps.json
+E:\SystemMonitor\SystemMonitor\SystemMonitor.Infrastructure\bin\Debug\net8.0\SystemMonitor.Infrastructure.dll
+E:\SystemMonitor\SystemMonitor\SystemMonitor.Infrastructure\bin\Debug\net8.0\SystemMonitor.Infrastructure.pdb
+E:\SystemMonitor\SystemMonitor\SystemMonitor.Infrastructure\bin\Debug\net8.0\SystemMonitor.Core.dll
+E:\SystemMonitor\SystemMonitor\SystemMonitor.Infrastructure\bin\Debug\net8.0\SystemMonitor.Core.pdb
+E:\SystemMonitor\SystemMonitor\SystemMonitor.Infrastructure\obj\Debug\net8.0\SystemMonitor.Infrastructure.csproj.AssemblyReference.cache
+E:\SystemMonitor\SystemMonitor\SystemMonitor.Infrastructure\obj\Debug\net8.0\SystemMonitor.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+E:\SystemMonitor\SystemMonitor\SystemMonitor.Infrastructure\obj\Debug\net8.0\SystemMonitor.Infrastructure.AssemblyInfoInputs.cache
+E:\SystemMonitor\SystemMonitor\SystemMonitor.Infrastructure\obj\Debug\net8.0\SystemMonitor.Infrastructure.AssemblyInfo.cs
+E:\SystemMonitor\SystemMonitor\SystemMonitor.Infrastructure\obj\Debug\net8.0\SystemMonitor.Infrastructure.csproj.CoreCompileInputs.cache
+E:\SystemMonitor\SystemMonitor\SystemMonitor.Infrastructure\obj\Debug\net8.0\SystemMonitor.Infrastructure.sourcelink.json
+E:\SystemMonitor\SystemMonitor\SystemMonitor.Infrastructure\obj\Debug\net8.0\SystemMo.B2891913.Up2Date
+E:\SystemMonitor\SystemMonitor\SystemMonitor.Infrastructure\obj\Debug\net8.0\SystemMonitor.Infrastructure.dll
+E:\SystemMonitor\SystemMonitor\SystemMonitor.Infrastructure\obj\Debug\net8.0\refint\SystemMonitor.Infrastructure.dll
+E:\SystemMonitor\SystemMonitor\SystemMonitor.Infrastructure\obj\Debug\net8.0\SystemMonitor.Infrastructure.pdb
+E:\SystemMonitor\SystemMonitor\SystemMonitor.Infrastructure\obj\Debug\net8.0\ref\SystemMonitor.Infrastructure.dll

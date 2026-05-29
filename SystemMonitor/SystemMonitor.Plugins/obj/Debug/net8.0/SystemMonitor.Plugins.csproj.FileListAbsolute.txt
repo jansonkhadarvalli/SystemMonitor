@@ -1,0 +1,16 @@
+E:\SystemMonitor\SystemMonitor\SystemMonitor.Plugins\bin\Debug\net8.0\SystemMonitor.Plugins.deps.json
+E:\SystemMonitor\SystemMonitor\SystemMonitor.Plugins\bin\Debug\net8.0\SystemMonitor.Plugins.dll
+E:\SystemMonitor\SystemMonitor\SystemMonitor.Plugins\bin\Debug\net8.0\SystemMonitor.Plugins.pdb
+E:\SystemMonitor\SystemMonitor\SystemMonitor.Plugins\bin\Debug\net8.0\SystemMonitor.Core.dll
+E:\SystemMonitor\SystemMonitor\SystemMonitor.Plugins\bin\Debug\net8.0\SystemMonitor.Core.pdb
+E:\SystemMonitor\SystemMonitor\SystemMonitor.Plugins\obj\Debug\net8.0\SystemMonitor.Plugins.csproj.AssemblyReference.cache
+E:\SystemMonitor\SystemMonitor\SystemMonitor.Plugins\obj\Debug\net8.0\SystemMonitor.Plugins.GeneratedMSBuildEditorConfig.editorconfig
+E:\SystemMonitor\SystemMonitor\SystemMonitor.Plugins\obj\Debug\net8.0\SystemMonitor.Plugins.AssemblyInfoInputs.cache
+E:\SystemMonitor\SystemMonitor\SystemMonitor.Plugins\obj\Debug\net8.0\SystemMonitor.Plugins.AssemblyInfo.cs
+E:\SystemMonitor\SystemMonitor\SystemMonitor.Plugins\obj\Debug\net8.0\SystemMonitor.Plugins.csproj.CoreCompileInputs.cache
+E:\SystemMonitor\SystemMonitor\SystemMonitor.Plugins\obj\Debug\net8.0\SystemMonitor.Plugins.sourcelink.json
+E:\SystemMonitor\SystemMonitor\SystemMonitor.Plugins\obj\Debug\net8.0\SystemMo.11549F11.Up2Date
+E:\SystemMonitor\SystemMonitor\SystemMonitor.Plugins\obj\Debug\net8.0\SystemMonitor.Plugins.dll
+E:\SystemMonitor\SystemMonitor\SystemMonitor.Plugins\obj\Debug\net8.0\refint\SystemMonitor.Plugins.dll
+E:\SystemMonitor\SystemMonitor\SystemMonitor.Plugins\obj\Debug\net8.0\SystemMonitor.Plugins.pdb
+E:\SystemMonitor\SystemMonitor\SystemMonitor.Plugins\obj\Debug\net8.0\ref\SystemMonitor.Plugins.dll

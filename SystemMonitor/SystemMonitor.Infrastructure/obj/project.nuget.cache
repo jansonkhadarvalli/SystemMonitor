@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "U299T88ufn4=",
+  "success": true,
+  "projectFilePath": "E:\\SystemMonitor\\SystemMonitor\\SystemMonitor.Infrastructure\\SystemMonitor.Infrastructure.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Janson\\.nuget\\packages\\system.configuration.configurationmanager\\9.0.8\\system.configuration.configurationmanager.9.0.8.nupkg.sha512",
+    "C:\\Users\\Janson\\.nuget\\packages\\system.diagnostics.eventlog\\9.0.8\\system.diagnostics.eventlog.9.0.8.nupkg.sha512",
+    "C:\\Users\\Janson\\.nuget\\packages\\system.diagnostics.performancecounter\\9.0.8\\system.diagnostics.performancecounter.9.0.8.nupkg.sha512",
+    "C:\\Users\\Janson\\.nuget\\packages\\system.security.cryptography.protecteddata\\9.0.8\\system.security.cryptography.protecteddata.9.0.8.nupkg.sha512"
+  ],
+  "logs": []
+}

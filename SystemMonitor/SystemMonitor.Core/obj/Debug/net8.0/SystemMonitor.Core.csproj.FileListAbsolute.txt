@@ -1,0 +1,12 @@
+E:\SystemMonitor\SystemMonitor\SystemMonitor.Core\bin\Debug\net8.0\SystemMonitor.Core.deps.json
+E:\SystemMonitor\SystemMonitor\SystemMonitor.Core\bin\Debug\net8.0\SystemMonitor.Core.dll
+E:\SystemMonitor\SystemMonitor\SystemMonitor.Core\bin\Debug\net8.0\SystemMonitor.Core.pdb
+E:\SystemMonitor\SystemMonitor\SystemMonitor.Core\obj\Debug\net8.0\SystemMonitor.Core.GeneratedMSBuildEditorConfig.editorconfig
+E:\SystemMonitor\SystemMonitor\SystemMonitor.Core\obj\Debug\net8.0\SystemMonitor.Core.AssemblyInfoInputs.cache
+E:\SystemMonitor\SystemMonitor\SystemMonitor.Core\obj\Debug\net8.0\SystemMonitor.Core.AssemblyInfo.cs
+E:\SystemMonitor\SystemMonitor\SystemMonitor.Core\obj\Debug\net8.0\SystemMonitor.Core.csproj.CoreCompileInputs.cache
+E:\SystemMonitor\SystemMonitor\SystemMonitor.Core\obj\Debug\net8.0\SystemMonitor.Core.sourcelink.json
+E:\SystemMonitor\SystemMonitor\SystemMonitor.Core\obj\Debug\net8.0\SystemMonitor.Core.dll
+E:\SystemMonitor\SystemMonitor\SystemMonitor.Core\obj\Debug\net8.0\refint\SystemMonitor.Core.dll
+E:\SystemMonitor\SystemMonitor\SystemMonitor.Core\obj\Debug\net8.0\SystemMonitor.Core.pdb
+E:\SystemMonitor\SystemMonitor\SystemMonitor.Core\obj\Debug\net8.0\ref\SystemMonitor.Core.dll
